@@ -43,6 +43,12 @@
   transition: all 500ms ease-in-out;
 }
 
+.baseStyles {
+ @apply mb-5 w-full rounded-lg bg-primary-300 px-5 py-3 placeholder-white
+}
+
+
+
 html,
 body,
 #root,
@@ -54,3 +60,41 @@ body,
     font-family: var(--font-dmsans);
     scroll-behavior: smooth;
 }
+
+
+/* Swiper Navigation Arrows */
+.swiper-button-next,
+.swiper-button-prev {
+    color: #FFC132 !important; /* Желтый цвет */
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+
+/* Swiper Pagination */
+#ourclasses .swiper {
+    padding-bottom: 50px;
+}
+
+#ourclasses .swiper-pagination-bullet {
+    width: 12px;
+    height: 12px;
+    background: #ccc;
+    opacity: 0.7;
+}
+
+#ourclasses .swiper-pagination-bullet-active {
+    background: #FF616A;
+    opacity: 1;
+}
+
+/* Hide arrows on mobile */
+@media (max-width: 1124px) {
+    .swiper-button-next,
+    .swiper-button-prev {
+        display: none !important;
+    }
+}
+
